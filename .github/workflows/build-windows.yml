@@ -47,7 +47,7 @@ jobs:
 
       - name: Build installer
         shell: bash
-        run: bun run tauri build --bundles nsis --config '{"bundle":{"createUpdaterArtifacts":false}}'
+                run: bun run tauri build --bundles nsis --config '{"bundle":{"createUpdaterArtifacts":false,"windows":{"signCommand":null}}}'
 
       - uses: actions/upload-artifact@v4
         with:
